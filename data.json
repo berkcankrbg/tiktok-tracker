@@ -1146,5 +1146,14 @@
       "heart_count": 126858,
       "message": "Profil verisi başarıyla çekildi"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "time": "10:48:49",
+    "username": "gzlyorum",
+    "data": {
+      "status": "error",
+      "error": "HTTP 403"
+    }
   }
 ]
