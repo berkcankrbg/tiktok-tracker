@@ -1257,5 +1257,18 @@
       "heart_count": 128438,
       "message": "Profil verisi başarıyla çekildi"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "time": "02:35:31",
+    "username": "gzlyorum",
+    "data": {
+      "status": "success",
+      "username": "gzlyorum",
+      "follower_count": 10361,
+      "video_count": 48,
+      "heart_count": 128332,
+      "message": "Profil verisi başarıyla çekildi"
+    }
   }
 ]
