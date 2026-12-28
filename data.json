@@ -1315,5 +1315,18 @@
       "status": "error",
       "error": "HTTP 403"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "time": "00:45:49",
+    "username": "gzlyorum",
+    "data": {
+      "status": "success",
+      "username": "gzlyorum",
+      "follower_count": 10212,
+      "video_count": 45,
+      "heart_count": 130023,
+      "message": "Profil verisi başarıyla çekildi"
+    }
   }
 ]
